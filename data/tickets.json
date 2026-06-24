@@ -1,0 +1,56 @@
+[
+  {
+    "ticket_id": "TKT-1001",
+    "status": "OPEN",
+    "issue": "Vpn issue",
+    "original_question": "Create a ticket for VPN issue",
+    "priority": "MEDIUM",
+    "created_at": "2026-06-24T09:15:04Z",
+    "updated_at": "2026-06-24T09:15:04Z"
+  },
+  {
+    "ticket_id": "TKT-1002",
+    "status": "OPEN",
+    "issue": "Login issue",
+    "original_question": "Create a support ticket for login issue",
+    "priority": "MEDIUM",
+    "created_at": "2026-06-24T09:19:46Z",
+    "updated_at": "2026-06-24T09:19:46Z"
+  },
+  {
+    "ticket_id": "TKT-1003",
+    "status": "OPEN",
+    "issue": "Something is broken",
+    "original_question": "something is broken",
+    "priority": "LOW",
+    "created_at": "2026-06-24T09:19:46Z",
+    "updated_at": "2026-06-24T09:19:46Z"
+  },
+  {
+    "ticket_id": "TKT-1004",
+    "status": "OPEN",
+    "issue": "Login issue",
+    "original_question": "Create a support ticket for login issue",
+    "priority": "MEDIUM",
+    "created_at": "2026-06-24T17:17:22Z",
+    "updated_at": "2026-06-24T17:17:22Z"
+  },
+  {
+    "ticket_id": "TKT-1005",
+    "status": "OPEN",
+    "issue": "My login issue",
+    "original_question": "create a support ticket for my login issue",
+    "priority": "MEDIUM",
+    "created_at": "2026-06-24T17:49:13Z",
+    "updated_at": "2026-06-24T17:49:13Z"
+  },
+  {
+    "ticket_id": "TKT-1006",
+    "status": "OPEN",
+    "issue": "My login issue",
+    "original_question": "create a support ticket for my login issue",
+    "priority": "MEDIUM",
+    "created_at": "2026-06-24T18:11:46Z",
+    "updated_at": "2026-06-24T18:11:46Z"
+  }
+]
